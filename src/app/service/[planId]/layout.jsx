@@ -5,7 +5,7 @@ export async function generateMetadata({ params }) {
     const plan = servicecontent.find((plan) => plan.id == planId);
 
     return {
-    title: `${plan.name} | mishima's portfolio`,
+    title: `${plan.name} | Missie's portfolio`,
     description: plan.catch,
   };
 }

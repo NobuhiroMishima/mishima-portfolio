@@ -59,7 +59,7 @@ function About() {
               className={appearLeft(isVisible3, "flex gap-5 items-center")}
               style={{ transitionDelay: "100ms" }}
             >
-              <p className="inline-block font-bold text-xl">mishima</p>
+              <p className="inline-block font-bold text-xl">Missie</p>
               <CategoryBadge text={"Web Creator"} />
             </div>
             <div
@@ -72,7 +72,7 @@ function About() {
                 <strong className="font-bold text-strongred">
                   ユーザー体験を向上させること
                 </strong>
-                ”をモットーに、Webサイトやデジタルプロダクトに関わるさまざまな課題を解決してきたmishimaです。
+                ”をモットーに、Webサイトやデジタルプロダクトに関わるさまざまな課題を解決してきたMissieです。
                 <br />
                 ユーザー体験を大切にしながら
                 <strong className="font-bold text-strongred">
