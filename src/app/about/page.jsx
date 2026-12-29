@@ -31,7 +31,7 @@ function Page() {
       </div>
       <div className="flex flex-col gap-y-20 sm:gap-y-28 md:gap-y-24">
         <section ref={ref1} className={appearRight(isVisible1, "relative")}>
-          <div className="absolute top-0 left-0 bg-contentgray rounded-tr-lg rounded-br-lg w-[calc(100%-20px)] sm:w-[calc(100%-40px)] md:w-[calc(100%-64px)] lg:w-[calc(100%*0.82)] lg:h-[500px] h-[600px] sm:h-[520px] md:h-[460px] z-[-10]"></div>
+          <div className="absolute top-0 left-0 bg-contentgray rounded-tr-lg rounded-br-lg w-[calc(100%-20px)] sm:w-[calc(100%-40px)] md:w-[calc(100%-64px)] lg:w-[calc(100%*0.82)] h-full z-[-10]"></div>
           <div className="px-28 max-lg:px-16 max-md:px-10 max-xs:px-5 lg:py-16 py-12">
             <div className="max-w-6xl mx-auto flex flex-wrap flex-row justify-center md:justify-between gap-x-10 lg:gap-x-16 pr-5 sm:pr-10 md:pr-32 lg:pr-36">
               <div className="w-full">
@@ -49,6 +49,8 @@ function Page() {
                     1996年、広島県生まれ。筑波大学大学院にて情報工学を専攻し、修了。
                     <br />
                     HR系SaaSプロダクト事業で3年間カスタマーサクセスを経験後、Webディレクター兼PdMへとキャリアチェンジ。
+                    その後、バックオフィス系SaaS企業でPdMを務め、現在はPMMとしてプロダクトの価値を市場に届ける役割を担っています。
+                    <br />
                     副業ではデザインやエンジニアリングの領域をカバーしながら、Webクリエイターとして企画からデザイン・コーディングまで一貫して手掛けています。
                   </p>
                 </div>
@@ -101,7 +103,7 @@ function Page() {
             <div ref={ref3} className={appearUp(isVisible3, "mb-10")}>
               <SubHeadline text="Skills" />
               <p>
-                企画、デザイン・設計から実装まで幅広くスキルセットを保有しています。（2025年3月現在）
+                企画、デザイン・設計から実装まで幅広くスキルセットを保有しています。
               </p>
             </div>
             <div className="flex flex-col lg:flex-row gap-16 justify-between lg:items-start">
@@ -111,7 +113,7 @@ function Page() {
               >
                 <Image src="/assets/chart.png" alt="" width={560} height={560} />
                 <p>
-                  ※現在は、本業でPdM業務を担当し、副業でエンジニアリング業務を行っています。
+                  ※現在は、本業でPMM業務を担当し、副業でエンジニアリング業務を行っています。
                 </p>
               </div>
               <div className="flex flex-row lg:flex-col flex-wrap gap-y-6 justify-around">
