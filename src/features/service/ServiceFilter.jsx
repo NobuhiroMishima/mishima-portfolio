@@ -1,23 +1,27 @@
-import { useEffect } from "react"
+import { categories } from "./constants/categories";
 
-function ServiceFilter({activeCategory, setActiveCategory, services, setFilterd}) {
-    useEffect(() => {
-        if(activeCategory === 'all'){
-            setFilterd(services)
-        }else{
-            setFilterd(services.filter((service) => 
-                service.type.includes(activeCategory)
-            ))
-        }
-    }, [activeCategory, setFilterd, services])
+const filters = [
+  { value: "all", label: "全て" },
+  ...categories.map(({ name }) => ({ value: name, label: name })),
+];
+
+function ServiceFilter({ activeCategory, setActiveCategory }) {
   return (
-    <div className='flex lg:flex-col gap-2 md:gap-5'>
-        <button className={activeCategory === 'all' ? 'bg-taggreen py-1 px-3 text-white rounded-lg': "none"} id="cta_service_filter_all" onClick={() => setActiveCategory('all')}>全て</button>
-        <button className={activeCategory === 'Planning' ? 'bg-taggreen py-1 px-3 text-white rounded-lg': "none"} id="cta_service_filter_planning" onClick={() => setActiveCategory('Planning')}>Planning</button>
-        <button className={activeCategory === 'Design' ? 'bg-taggreen py-1 px-3 text-white rounded-lg': "none"} id="cta_service_filter_design" onClick={() => setActiveCategory('Design')}>Design</button>
-        <button className={activeCategory === 'Development' ? 'bg-taggreen py-1 px-3 text-white rounded-lg': "none"} id="cta_service_filter_development" onClick={() => setActiveCategory('Development')}>Development</button>
+    <div className="flex flex-wrap lg:flex-col gap-2 md:gap-5">
+      {filters.map(({ value, label }) => (
+        <button
+          key={value}
+          className={`py-1 px-3 rounded-lg ${
+            activeCategory === value ? "bg-taggreen text-white" : ""
+          }`}
+          id={`cta_service_filter_${value.toLowerCase()}`}
+          onClick={() => setActiveCategory(value)}
+        >
+          {label}
+        </button>
+      ))}
     </div>
-  )
+  );
 }
 
-export default ServiceFilter
+export default ServiceFilter;

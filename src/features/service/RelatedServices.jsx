@@ -16,11 +16,20 @@ const RelatedServices = ({ currentService }) => {
       service.type.some((type) => currentType.includes(type)) // typeが一致するものをフィルタリング
   );
 
+  // 同じ種類のサービスがない場合は、他のサービスを紹介する
+  const services =
+    relatedServices.length > 0
+      ? relatedServices
+      : servicecontent
+          .slice(1)
+          .filter((service) => service.id !== currentService.id)
+          .slice(0, 3);
+
   return (
     <div ref={elementRef} className={appearUp(isVisible, "flex flex-col")}>
       <SubHeadline text="Related Services" />
-      <div className="related-services">
-        {relatedServices.map((service) => (
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+        {services.map((service) => (
           <ServiceBanner key={service.id} service={service} />
         ))}
       </div>

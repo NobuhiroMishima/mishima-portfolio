@@ -18,8 +18,51 @@ export const servicecontent = [
             'Googleアナリティクス設定',
             '納品後1カ月Webサイト分析'
         ],
-        mainimage: "/assets/service/mainImage/main_fullplan.png",
-        cardimage: "/assets/service/cardImage/serviceCard_fullplan.png"
+        motif: "web",
+    },
+    {
+        id: 7,
+        name: 'スカウト配信代行プラン',
+        subcatch: '候補者選定から効果振り返りまで',
+        catch: 'スカウト業務をまるごと代行いたします。',
+        plandescription: 'ダイレクトリクルーティングは、求める人材に直接アプローチできる一方で、候補者を探し、一人ひとりに合わせた文面を書き、配信を続けるには多くの時間がかかります。\n本サービスでは、ターゲットの整理から候補者の選定、スカウト文面の作成、配信、毎月の効果振り返りまでを代行いたします。\n\nダイレクトリクルーティングサービスのカスタマーサクセスとプロダクト開発に携わった経験をもとに、採用担当者の負担を減らしながら、返信につながるスカウトを一緒に作ります。',
+        type: ['Recruiting'],
+        plancategory: '本サイト経由専用プラン',
+        minprice: 50000,
+        pricesupport: [
+            '上記は月50通までの1か月分の料金になります。',
+            '配信数や職種の数によって、料金が追加される可能性があります。',
+            'スカウト媒体の利用料金は含まれません。',
+            '具体的な料金については、お問い合わせの際に詳細な見積もりをお知らせいたします。'
+        ],
+        scope: {
+            include: ['ターゲットの整理', '候補者の選定', 'スカウト文面の作成', 'スカウトの配信', '月1回の効果振り返り'],
+            exclude: ['候補者との面談・日程調整', '人材の紹介・あっせん', '平日日中の即時対応'],
+            period: '1か月単位でご依頼いただけます。',
+        },
+        motif: "scout",
+    },
+    {
+        id: 8,
+        name: '動画制作プラン',
+        subcatch: '構成・編集・アニメーションまで',
+        catch: '伝えたいことが伝わる短尺動画を制作いたします。',
+        plandescription: 'サービスの紹介やイベントの告知など、文章だけでは伝わりにくい内容も、動画なら短い時間で印象に残せます。\n本サービスでは、目的に合わせた構成づくりから、編集、アニメーション、BGM・字幕の追加、書き出しまでを一貫して対応いたします。\n\n映像編集ソフトに加えて、プログラムで動画を生成する技術も使用しています。文字や図形を動かすモーション中心の動画も制作できます。',
+        type: ['Movie'],
+        plancategory: '本サイト経由専用プラン',
+        minprice: 50000,
+        pricesupport: [
+            '上記は60秒までの動画1本、修正2回までの料金になります。',
+            '動画の長さや演出の内容によって、料金が追加される可能性があります。',
+            '有料の素材や楽曲を使用する場合は、別途実費をいただきます。',
+            '具体的な料金については、お問い合わせの際に詳細な見積もりをお知らせいたします。'
+        ],
+        scope: {
+            include: ['構成の作成', '映像の編集', 'アニメーションの制作', 'BGM・字幕の追加', '動画ファイルの書き出し'],
+            exclude: ['撮影', '出演者・ナレーターの手配'],
+            period: '2〜4週間程度です。',
+        },
+        motif: "movie",
     },
     {
         id: 2,
@@ -40,8 +83,7 @@ export const servicecontent = [
             'Googleアナリティクス設定',
             'データ・サーバーアップ選択OK'
         ],
-        mainimage: "/assets/service/mainImage/main_cording.svg",
-        cardimage: "/assets/service/cardImage/serviceCard_cording.png",
+        motif: "code",
     },
     {
         id: 3,
@@ -62,31 +104,8 @@ export const servicecontent = [
             '要件内の修正回数無制限',
             '充実のアフターサポート'
         ],
-        mainimage: "/assets/service/mainImage/main_dev.svg",
-        cardimage: "/assets/service/cardImage/serviceCard_dev.png",
+        motif: "system",
     },
-    // {
-    //     id: 4,
-    //     name: 'ランディングページコーディングプラン',
-    //     subcatch: 'マーケティングに特化',
-    //     catch: 'コンバージョン率を高めるランディングページを制作いたします。',
-    //     plandescription: '商品やサービスを効果的にプロモーションするためには、ユーザーの関心を一瞬で引き付け、明確な行動を促すランディングページ（LP）が欠かせません。\n本サービスでは、ユーザー心理やマーケティング戦略を考慮した構成設計を行い、目を引くビジュアルデザインと直感的なナビゲーションを融合させたLPを制作します。また、SEOやモバイルフレンドリーなデザインを取り入れ、あらゆるデバイスで高いコンバージョン率を実現します。',
-    //     type: 'Development',
-    //     plancategory: '本サイト経由専用プラン',
-    //     minprice: 50000,
-    //     pricesupport: [
-    //         '上記は1ページのシンプルなWebサイトの料金になります',
-    //         'Webサイトの実装内容によって、料金が追加される可能性があります。',
-    //         '具体的な料金については、お問い合わせの際に詳細な見積もりをお知らせいたします。'
-    //     ],
-    //     freeoption:[
-    //         'SEO対策',
-    //         'Googleアナリティクス設定',
-    //         '納品後1カ月Webサイト分析'
-    //     ],
-    //     mainimage: "/assets/service/mainImage/main_fullplan.png",
-    //     cardimage: "/assets/service/cardImage/serviceCard_lp.png",
-    // },
     {
         id: 5,
         name: 'UI/UX改善コンサルティングプラン',
@@ -106,12 +125,11 @@ export const servicecontent = [
             'カスタマージャーニーマップ作成',
             'ワイヤーフレーム作成'
         ],
-        mainimage: "/assets/service/mainImage/main_consulting.svg",
-        cardimage: "/assets/service/cardImage/serviceCard_consulting.png",
+        motif: "research",
     },
     {
         id: 6,
-        name: ' UI/UXデザインプラン',
+        name: 'UI/UXデザインプラン',
         subcatch: 'あなたのイメージを実現',
         catch: 'ユーザーエクスペリエンス向上を目指した改善案を提案します。',
         plandescription: 'Webサイトやアプリの第一印象を左右するのは、そのデザインです。魅力的かつ直感的なUI（ユーザーインターフェース）は、ユーザーの心を掴むだけでなく、スムーズな操作体験を提供します。\n本サービスでは、クライアントのブランドや目的を深く理解し、ユーザー視点に立ったプロフェッショナルなデザインを制作します。独自性のあるビジュアルと、情報が整理されたレイアウトを組み合わせることで、見た目の美しさと使いやすさを両立。さらに、デザインの段階からレスポンシブ対応を考慮し、あらゆるデバイスで最適なユーザー体験を提供します。',
@@ -128,7 +146,6 @@ export const servicecontent = [
             'レスポンシブデザイン対応',
             '要件内の修正回数無制限'
         ],
-        mainimage: "/assets/service/mainImage/main_design.svg",
-        cardimage: "/assets/service/cardImage/serviceCard_design.png",
+        motif: "design",
     },
 ]

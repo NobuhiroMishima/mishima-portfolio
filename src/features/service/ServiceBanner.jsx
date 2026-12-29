@@ -3,7 +3,8 @@ import React from "react";
 import Link from "next/link";
 import { appear } from "@/components/utils/appear";
 import useIntersectionObserver from "@/components/hooks/useIntersectionObserver";
-import Image from "next/image";
+import ServiceVisual from "./ServiceVisual";
+
 function ServiceBanner({ service }) {
   const { elementRef, isVisible } = useIntersectionObserver();
 
@@ -11,22 +12,12 @@ function ServiceBanner({ service }) {
     <Link
       href={`/service/${service.id}`}
       ref={elementRef}
-      className={appear(isVisible, "max-w-[400px] inline-block")}
+      className={appear(isVisible, "block w-full max-w-[400px]")}
       id="cta_service_banner"
     >
-      <Image
-        src={service.cardimage}
-        alt={`${service.name} Image`}
-        className="h-36 object-contain shadow-lg duration-500 hover:opacity-80 hover:bg-gray-100 hover:rounded-md"
-        style={{
-          objectFit: "cover",
-          width: "100%",
-          height: "auto",
-          maxWidth: "400px",
-        }}
-        width={360}
-        height={144}
-      />
+      <div className="h-full rounded-lg shadow-lg duration-500 hover:shadow-card-md hover:translate-y-[-2px]">
+        <ServiceVisual service={service} />
+      </div>
     </Link>
   );
 }
