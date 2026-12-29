@@ -53,7 +53,7 @@ function Header() {
       className={`px-28 max-lg:px-16 max-md:px-10 max-xs:px-5 py-4 shadow-inner z-10 fixed top-0 left-0 right-0 transition-colors duration-300 ${headerBgClass}`}
     >
       <div className="mx-auto flex justify-between items-center">
-        <Link href={"/"} className="max-lg:w-60" id="cta_header_title">
+        <Link href={"/"} className="max-lg:w-60 md:max-lg:w-52" id="cta_header_title">
           {pathname === "/" ? (
             isScrolled ? (
               <Image
@@ -96,7 +96,7 @@ function Header() {
           )}
         </div>
         <nav className={`max-md:hidden ${headerTextColorClass}`}>
-          <ul className="flex gap-6 xl:gap-12">
+          <ul className="flex gap-4 lg:gap-6 xl:gap-12">
             {MenuLinks.map((item) => {
               return item === "Home" ? (
                 <li key={item} className="text-xl lg:text-2xl lg:font-bold" id="cta_nav_home">

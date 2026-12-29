@@ -2,7 +2,8 @@ const MenuLinks =[
     'Home',
     'Works',
     'About',
-    'Service'
+    'Service',
+    'Articles'
 ]
 
 export { MenuLinks }
