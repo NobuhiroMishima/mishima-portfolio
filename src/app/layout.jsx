@@ -17,9 +17,9 @@ const geistMono = localFont({
 
 export const metadata = {
   metadataBase: new URL("https://mishimaworks.jp"),
-  title: "mishima's portfolio | Webクリエイター",
+  title: "Missie's portfolio | Webクリエイター",
   description:
-    "Webクリエイターとして、Webサイトやデジタルプロダクトの課題解決に取り組む三島（mishima）のポートフォリオです。プランニング、デザイン、開発を通じて、ユーザー体験の向上に貢献します。",
+    "Webクリエイターとして、Webサイトやデジタルプロダクトの課題解決に取り組むMissieのポートフォリオです。プランニング、デザイン、開発を通じて、ユーザー体験の向上に貢献します。",
   keywords: [
     "ポートフォリオ",
     "Webクリエイター",
@@ -31,52 +31,54 @@ export const metadata = {
     "フリーランス",
     "制作事例",
     "mishimaworks",
+    "Missie",
   ],
   generator: "Next.js",
   applicationName: "mishimaworks",
   authors: [
     {
-      name: "Nobuhito Mishima",
+      name: "Missie",
       url: "https://mishimaworks.jp",
     },
   ],
-  creator: "Nobuhito Mishima",
-  publisher: "Nobuhito Mishima",
+  creator: "Missie",
+  publisher: "Missie",
   referrer: "origin",
   robots: "index, follow, max-image-preview:large",
   alternates: {
     canonical: "https://mishimaworks.jp",
   },
   openGraph: {
-    title: "mishima's portfolio | Webクリエイター",
+    title: "Missie's portfolio | Webクリエイター",
     description:
-      "Webサイトやデジタルプロダクトの課題解決を行うmishimaのポートフォリオ。",
+      "Webサイトやデジタルプロダクトの課題解決を行うMissieのポートフォリオ。",
     images: [
       {
         url: "/images/ogp.jpg",
         width: 1200,
         height: 630,
-        alt: "mishimaのポートフォリオサイト | プランニング・デザイン・開発の実績",
+        alt: "Missieのポートフォリオサイト | プランニング・デザイン・開発の実績",
         type: "image/jpeg",
       },
     ], //OGP画像
   },
   icons: {
     icon: "/favicon.ico",
+    apple: "/apple-icon.png",
   },
   twitter: {
     card: "summary_large_image",
     site: "@haganemental21",
     creator: "@haganemental21",
-    title: "mishima's portfolio | Webクリエイター",
+    title: "Missie's portfolio | Webクリエイター",
     description:
-      "Webサイトやデジタルプロダクトの課題解決を行うmishimaのポートフォリオ。",
+      "Webサイトやデジタルプロダクトの課題解決を行うMissieのポートフォリオ。",
     images: [
       {
         url: "/images/ogp.jpg",
         width: 1200,
         height: 630,
-        alt: "mishimaのポートフォリオサイト | プランニング・デザイン・開発の実績",
+        alt: "Missieのポートフォリオサイト | プランニング・デザイン・開発の実績",
         type: "image/jpeg",
       },
     ], //OGP画像

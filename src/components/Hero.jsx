@@ -126,7 +126,7 @@ function Hero() {
         </div>
         <div className="absolute bottom-5 lg:bottom-20 left-5 xs:left-10 md:left-16 lg:left-40 flex flex-col gap-5">
           <div className={appearRight(isVisible)} style={{ transitionDelay: "1000ms" }}>
-            <h1 className="text-2xl lg:text-4xl">mishima</h1>
+            <h1 className="text-2xl lg:text-4xl">Missie</h1>
             <p className="text-lg lg:text-xl">This is a web creator&#39;s portfolio site.</p>
           </div>
           <div>
@@ -167,7 +167,7 @@ function Hero() {
       </div>
       {/* <div className="relative z-5 py-60 px-20 md:px-40 xl:p-60 text-white flex flex-col lg:flex-row gap-10 justify-between">
         <div>
-          <h1 className="text-5xl">mishima</h1>
+          <h1 className="text-5xl">Missie</h1>
           <p className="text-xl">This is a web creator's portfolio site</p>
         </div>
         <div className="text-white text-2xl lg:text-3xl xl:text-4xl leading-relaxed ">

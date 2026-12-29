@@ -4,7 +4,7 @@ export async function generateMetadata({ params }) {
   const { projectId } = await params;
   const project = projects.find((project) => project.id == projectId);
   return {
-    title: `${project.name} | mishima's portfolio`,
+    title: `${project.name} | Missie's portfolio`,
     description: `${project.description}${project.overview}`,
   };
 }

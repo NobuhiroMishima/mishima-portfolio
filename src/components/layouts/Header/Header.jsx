@@ -60,7 +60,7 @@ function Header() {
                 src={"/assets/logoB.svg"}
                 width={398}
                 height={50}
-                alt="mishima's portfolio"
+                alt="Missie's portfolio"
                 priority
               />
             ) : (
@@ -68,7 +68,7 @@ function Header() {
                 src={"/assets/logoW.svg"}
                 width={398}
                 height={50}
-                alt="mishima's portfolio"
+                alt="Missie's portfolio"
                 priority
               />
             )
@@ -77,7 +77,7 @@ function Header() {
               src={"/assets/logoB.svg"}
               width={398}
               height={50}
-              alt="mishima's portfolio"
+              alt="Missie's portfolio"
               priority
             />
           )}

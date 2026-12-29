@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MenuLinks } from "../Header/constants/menuLinks";
 import Link from "next/link";
 import { FaSquareXTwitter } from "react-icons/fa6";
@@ -25,6 +25,12 @@ function Footer() {
   });
 
   const [isModalOpen, setIsModalOpen] = useState(false);
+
+  // 静的ページなので、閲覧時の年に合わせてコピーライトを更新する
+  const [year, setYear] = useState(2026);
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
 
   const validateInputs = () => {
     const newErrors = {};
@@ -143,7 +149,7 @@ function Footer() {
                 <Link href={"/"} id="cta_footer_title">
                   <Image
                     src={"/assets/footer/logo-sm.svg"}
-                    alt=""
+                    alt="Missie's portfolio"
                     width={200}
                     height={30}
                   />
@@ -267,7 +273,7 @@ function Footer() {
           </div>
           <div>
             <p className="text-white text-sm text-center p-5">
-              &copy; 2025 mishima All Rights Reserved
+              &copy; {year} Missie All Rights Reserved
             </p>
           </div>
         </div>

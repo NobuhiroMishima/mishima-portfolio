@@ -40,7 +40,7 @@ function Page() {
               <div className="flex-1 max-md:order-3">
                 <div className="flex gap-5 items-center mb-4">
                   <p className="inline-block font-bold text-lg lg:text-xl">
-                    mishima
+                    Missie
                   </p>
                   <CategoryBadge text={"Web Creator"} />
                 </div>
