@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import Headline from "@/components/elements/title/Headline";
 import { servicecontent } from "@/features/service/constants/servicecontent";
 import "../../../app/rotateCard.css";
@@ -5,6 +6,7 @@ import RelatedServices from "@/features/service/RelatedServices";
 import PageTransitionButton from "@/components/elements/button/PageTransitionButton";
 import ServiceDetailContent from "@/features/service/ServiceDetailContent";
 import ServiceDetailOption from "@/features/service/ServiceDetailOption";
+import ServiceScope from "@/features/service/ServiceScope";
 import ServiceMV from "@/features/service/ServiceMV";
 import ServiceTitle from "@/features/service/ServiceTitle";
 
@@ -31,7 +33,8 @@ async function PlanDetail({ params }) {
             <ServiceTitle plan={plan} />
           </div>
           <ServiceDetailContent plan={plan} />
-          <ServiceDetailOption plan={plan} />
+          {plan.scope && <ServiceScope scope={plan.scope} />}
+          {plan.freeoption && <ServiceDetailOption plan={plan} />}
         </div>
         <div className="mb-20">
           <RelatedServices currentService={currentService} />

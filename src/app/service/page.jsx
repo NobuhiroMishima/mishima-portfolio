@@ -3,36 +3,34 @@
 import { useEffect, useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Headline from "@/components/elements/title/Headline";
+import { categories } from "@/features/service/constants/categories";
 import { servicecontent } from "@/features/service/constants/servicecontent";
 import ServiceFilter from "@/features/service/ServiceFilter";
 import Link from "next/link";
 import useIntersectionObserver from "@/components/hooks/useIntersectionObserver";
 import { appearUp } from "@/components/utils/appear";
 import ServiceBanner from "@/features/service/ServiceBanner";
-import Image from "next/image";
+import ServiceVisual from "@/features/service/ServiceVisual";
+
+// 先頭のプランは一覧の上に大きく表示する
+const [featured, ...services] = servicecontent;
 
 function ServicePageContent() {
-  const [services, setServices] = useState([]);
   const [activeCategory, setActiveCategory] = useState("all");
-  const [filterd, setFilterd] = useState([]);
   const { elementRef, isVisible } = useIntersectionObserver();
   const searchParams = useSearchParams();
 
   useEffect(() => {
-    setServices(servicecontent.slice(1));
-    setFilterd(servicecontent.slice(1));
-  }, []);
-
-  useEffect(() => {
     const category = searchParams.get("category");
-    if (category) {
+    if (categories.some(({ name }) => name === category)) {
       setActiveCategory(category);
-      const filtered = servicecontent
-        .slice(1)
-        .filter((service) => service.type === category);
-      setFilterd(filtered);
     }
   }, [searchParams]);
+
+  const filtered =
+    activeCategory === "all"
+      ? services
+      : services.filter((service) => service.type.includes(activeCategory));
 
   return (
     <section className="px-28 max-lg:px-16 max-md:px-10 max-xs:px-5 py-16 pb-24 relative">
@@ -46,36 +44,28 @@ function ServicePageContent() {
         >
           <div>
             <p>
-              人気のサービス内容になります。お仕事のご依頼・ご相談の際にはページ最下部のお問い合わせからお願いいたします。
+              Web制作・開発に加えて、スカウト配信代行と動画制作も承っています。お仕事のご依頼・ご相談の際にはページ最下部のお問い合わせからお願いいたします。
               <br />
               ※サービスの詳細は各バナーをご確認ください。
               <br />
               ※下記サービス以外のご相談につきましてもお気軽にご連絡ください。
             </p>
           </div>
-          <div className="max-md:hidden flex justify-center" id="cta_service_banner_exclusive">
-            <Link href={`/service/${servicecontent[0].id}`}>
-              <Image
-                src={servicecontent[0].cardimage}
-                alt={`${servicecontent[0].name} Image`}
-                height={144}
-                width={1152}
-                className="object-contain shadow-lg duration-500 rounded-lg hover:opacity-80 hover:bg-gray-100"
-              />
-            </Link>
-          </div>
-          <div className="flex gap-y-10 lg:flex-row flex-col justify-between">
-            <div className="mr-16">
-              <ServiceFilter
-                activeCategory={activeCategory}
-                setActiveCategory={setActiveCategory}
-                services={services}
-                setFilterd={setFilterd}
-              />
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-20 md:gap-y-10 gap-y-5 md:place-items-center">
-              {filterd.map((service, index) => (
-                <ServiceBanner key={index} service={service} />
+          <Link
+            href={`/service/${featured.id}`}
+            className="block rounded-lg shadow-lg duration-500 hover:shadow-card-md hover:translate-y-[-2px]"
+            id="cta_service_banner_exclusive"
+          >
+            <ServiceVisual service={featured} variant="wide" />
+          </Link>
+          <div className="flex gap-y-10 lg:flex-row flex-col gap-x-16">
+            <ServiceFilter
+              activeCategory={activeCategory}
+              setActiveCategory={setActiveCategory}
+            />
+            <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-x-6 xl:gap-x-10 md:gap-y-10 gap-y-5 content-start">
+              {filtered.map((service) => (
+                <ServiceBanner key={service.id} service={service} />
               ))}
             </div>
           </div>

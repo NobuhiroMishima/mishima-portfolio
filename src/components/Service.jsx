@@ -16,10 +16,10 @@ function Service({ servicemenu }) {
         </div>
         <div className="mb-4">
           <p ref={elementRef} className={appearUp(isVisible)}>
-            現状のユーザー体験の課題発見や課題解決に向けた企画、デザイン・設計から実装まで、ワンストップで解決します。
+            現状のユーザー体験の課題発見や課題解決に向けた企画、デザイン・設計から実装まで、ワンストップで解決します。採用のスカウト配信代行や動画制作も承っています。
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-14 place-items-center">
+        <div className="flex flex-wrap justify-center gap-10">
           {servicemenu.map((menu, index) => (
             <ServiceCard key={index} menu={menu} index={index} />
           ))}
